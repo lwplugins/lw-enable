@@ -2,8 +2,8 @@
 Contributors: lwplugins
 Tags: enable, svg, upload, media
 Requires at least: 6.6
-Tested up to: 7.1
-Stable tag: 1.1.5
+Tested up to: 7.2
+Stable tag: 1.1.6
 Requires PHP: 8.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -88,6 +88,10 @@ The plugin performs comprehensive sanitization: script detection, XSS prevention
 5MB per file.
 
 == Changelog ==
+
+= 1.1.6 =
+* Update: Tested up to WordPress 7.2.
+* Update: Development dependencies updated for open security advisories (build tooling only; the plugin code is unchanged).
 
 = 1.1.5 =
 * Fix: Stricter validation of uploaded SVG content.
